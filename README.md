@@ -16,10 +16,15 @@ Estudante de Análise e Desenvolvimento de Sistemas e desenvolvedor em formaçã
 - [**Hub Games**](https://github.com/luisguigui/hub-games) — central de jogos e simuladores desktop em Python e CustomTkinter.
 - [**Buquê**](https://github.com/luisguigui/bouque) — experiência web animada de flores em arte ASCII, com mensagem personalizável.
 
-## Tecnologias
+## 🛠️ Tecnologias
 
-**Linguagens:** Python · JavaScript · HTML · CSS  
-**Bibliotecas e ferramentas:** CustomTkinter · Tkinter · Three.js · SQLite · Git · GitHub
+![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=000000)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-for-the-badge&logo=css&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
 ## Contato
 
